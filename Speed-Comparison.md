@@ -31,18 +31,18 @@ For fst and yada, we perform the common-prefix-search from all character positio
 
 ## Non-Overlapping Match
 
-| Library            | English | Japanese |
-| ------------------ | ------- | -------- | 
-| aho-corasick (NFA) |         |          |
-| aho-corasick (DFA) |         |          |
-| daachorse          |         |          |
+| Library            | English [ms]| Japanese [ms] |
+| ------------------ | -----------:| -------------:| 
+| aho-corasick (NFA) |      13.423 |        15.705 |
+| aho-corasick (DFA) |   **2.664** |         5.776 |
+| daachorse          |       4.035 |     **2.352** |
 
 ## Overlapping Match
 
-| Library            | English | Japanese |
-| ------------------ | ------- | -------- | 
-| aho-corasick (NFA) |         |          |
-| aho-corasick (DFA) |         |          |
-| daachorse          |         |          |
-| fst                |         |          |
-| yada               |         |          |
+| Library            | English [ms] | Japanese [ms] |
+| ------------------ | ------------:| -------------:| 
+| aho-corasick (NFA) |       15.194 |        39.694 |
+| aho-corasick (DFA) |    **3.115** |        17.641 |
+| daachorse          |        4.507 |    **12.197** |
+| fst                |       48.788 |        79.893 |
+| yada               |        7.239 |        15.719 |
