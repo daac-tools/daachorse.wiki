@@ -11,12 +11,12 @@ For the Japanese dataset, we use *[I Am a Cat (by Soseki Natsume)](https://www.a
 The following libraries are used for comparison:
 
 * [aho-corasick](https://github.com/BurntSushi/aho-corasick) (v0.7.18, NFA/DFA)
-* daachorse (v0.2.0, this library)
+* daachorse (v0.2.1, this library)
 
 For the overlapping match experiment, we additionally compare the following libraries:
 
 * [fst](https://github.com/BurntSushi/fst) (v0.4.7)
-* [yada](https://github.com/takuyaa/yada) (v0.4.0)
+* [yada](https://github.com/takuyaa/yada) (v0.5.0)
 
 ## Non-Overlapping Match
 
@@ -33,16 +33,16 @@ For fst and yada, we perform the common-prefix-search from all character positio
 
 | Library            | English [ms]| Japanese [ms] |
 | ------------------ | -----------:| -------------:| 
-| aho-corasick (NFA) |      13.423 |        15.705 |
-| aho-corasick (DFA) |   **2.664** |         5.776 |
-| daachorse          |       4.035 |     **2.352** |
+| aho-corasick (NFA) |      13.526 |        15.985 |
+| aho-corasick (DFA) |   **2.675** |         5.800 |
+| daachorse          |       4.011 |     **2.370** |
 
 ## Overlapping Match
 
 | Library            | English [ms] | Japanese [ms] |
 | ------------------ | ------------:| -------------:| 
-| aho-corasick (NFA) |       15.194 |        39.694 |
-| aho-corasick (DFA) |    **3.115** |        17.641 |
-| daachorse          |        4.507 |    **12.197** |
-| fst                |       48.788 |        79.893 |
-| yada               |        7.239 |        15.719 |
+| aho-corasick (NFA) |       15.588 |        48.662 |
+| aho-corasick (DFA) |    **3.127** |        18.357 |
+| daachorse          |        4.531 |    **13.800** |
+| fst                |       51.249 |        81.737 |
+| yada               |        7.244 |        17.002 |
