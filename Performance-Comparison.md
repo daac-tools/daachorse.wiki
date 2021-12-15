@@ -1,6 +1,6 @@
 This wiki shows the experimental results of time and memory for daachorse and other pattern matching libraries.
 
-# Experimental Setup
+# Experiment Setup
 
 ## Datasets
 
