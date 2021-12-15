@@ -34,7 +34,7 @@ The following is the specification of the used machine:
  - Memory: 64GiB
  - OS: CentOS Linux release 7.5.1804 (Core)
 
-# Experiment Result
+# Experiment Results
 
 The benchmark code can be found [here](https://github.com/legalforce-research/daachorse/tree/main/bench).
 
