@@ -20,7 +20,7 @@ We compared the following Aho-Corasick implementations:
 * [aho-corasick](https://github.com/BurntSushi/aho-corasick) (v0.7.18)
   * NFA
   * DFA
-* daachorse (v0.4.0, this library)
+* daachorse (v0.4.2, this library)
   * bytewise
   * charwise
 
@@ -47,12 +47,12 @@ We measured the elapsed time to perform `find_overlapping()` provided by the Aho
 
 | Library              | Word100K [ms] | UniDic [ms] |
 |----------------------|--------------:|------------:|
-| aho-corasick (NFA)   |          14.0 |        35.0 |
-| aho-corasick (DFA)   |       **3.6** |        23.1 |
-| daachorse (bytewise) |           4.1 |        11.7 |
-| daachorse (charwise) |           4.7 |     **6.9** |
-| fst                  |          35.2 |        56.5 |
-| yada                 |           5.9 |        12.6 |
+| aho-corasick (NFA)   |          14.1 |        35.9 |
+| aho-corasick (DFA)   |           3.6 |        23.0 |
+| daachorse (bytewise) |           4.2 |        11.0 |
+| daachorse (charwise) |       **3.3** |     **6.6** |
+| fst                  |          35.7 |        58.1 |
+| yada                 |           5.9 |        12.5 |
 
 ## Non-Overlapping Shortest Match
 
@@ -60,10 +60,10 @@ We measured the elapsed time to perform `find_iter()` provided by the Aho-Corasi
 
 | Library              | Word100K [ms] | UniDic [ms] |
 |----------------------|--------------:|------------:|
-| aho-corasick (NFA)   |          12.4 |        12.1 |
-| aho-corasick (DFA)   |       **3.1** |         5.3 |
-| daachorse (bytewise) |           3.8 |         2.0 |
-| daachorse (charwise) |           4.2 |     **1.5** |
+| aho-corasick (NFA)   |          12.4 |        12.0 |
+| aho-corasick (DFA)   |           3.1 |         5.2 |
+| daachorse (bytewise) |           3.7 |         1.5 |
+| daachorse (charwise) |       **2.9** |     **1.5** |
 
 ## Non-Overlapping Longest Match
 
@@ -71,10 +71,10 @@ We measured the elapsed time to perform `leftmost_find_iter()` (resp. `find_iter
 
 | Library              | Word100K [ms] | UniDic [ms] |
 |----------------------|--------------:|------------:|
-| aho-corasick (NFA)   |          14.2 |        29.3 |
-| aho-corasick (DFA)   |       **3.8** |        17.3 |
-| daachorse (bytewise) |           4.5 |         8.5 |
-| daachorse (charwise) |           4.8 |     **4.9** |
+| aho-corasick (NFA)   |          14.1 |        29.2 |
+| aho-corasick (DFA)   |           3.9 |        17.7 |
+| daachorse (bytewise) |           4.3 |         8.4 |
+| daachorse (charwise) |       **3.4** |     **5.0** |
 
 ## Non-Overlapping Leftmost-First Match
 
@@ -82,10 +82,10 @@ We measured the elapsed time to perform `leftmost_find_iter()` (resp. `find_iter
 
 | Library              | Word100K [ms] | UniDic [ms] |
 |----------------------|--------------:|------------:|
-| aho-corasick (NFA)   |          13.1 |        12.7 |
-| aho-corasick (DFA)   |       **3.6** |         6.1 |
-| daachorse (bytewise) |           4.1 |         2.9 |
-| daachorse (charwise) |           4.6 |     **2.2** |
+| aho-corasick (NFA)   |          12.7 |        12.6 |
+| aho-corasick (DFA)   |           3.5 |         6.2 |
+| daachorse (bytewise) |           4.0 |         3.0 |
+| daachorse (charwise) |       **3.2** |     **2.1** |
 
 ## Memory usage
 
@@ -95,7 +95,7 @@ We measured the memory usage reported by `heap_bytes()` provided by the Aho-Cora
 |----------------------|---------------:|-------------:|
 | aho-corasick (NFA)   |           12.8 |         63.5 |
 | aho-corasick (DFA)   |          763.8 |      2,664.2 |
-| daachorse (bytewise) |            8.3 |         34.7 |
-| daachorse (charwise) |           10.7 |         28.8 |
+| daachorse (bytewise) |            8.6 |         28.1 |
+| daachorse (charwise) |           11.2 |         25.2 |
 | fst                  |        **1.0** |      **2.8** |
 | yada                 |            2.9 |          9.4 |
