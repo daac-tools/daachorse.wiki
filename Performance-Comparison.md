@@ -46,7 +46,7 @@ The benchmark code can be found [here](https://github.com/daac-tools/daachorse/t
 
 ## Overlapping Match
 
-We measured the elapsed time [ms] to perform `find_overlapping()` provided by the Aho-Corasick implementations. For fst and yada, we performed common prefix searches from all positions in the target text.
+We measured the execution time [ms] of the `find_overlapping()` function provided by each Aho-Corasick implementation. For fst and yada, we performed common prefix searches from all positions in the target text.
 
 | Library              | Word100 |  Word5K | Word15K | Word100K |  UniDic |
 |----------------------|--------:|--------:|--------:|---------:|--------:|
@@ -59,7 +59,7 @@ We measured the elapsed time [ms] to perform `find_overlapping()` provided by th
 
 ## Non-Overlapping Shortest Match
 
-We measured the elapsed time [ms] to perform `find_iter()` provided by the Aho-Corasick implementations.
+We measured the execution time [ms] of the `find_iter()` function provided by each Aho-Corasick implementation.
 
 | Library              | Word100 |  Word5K | Word15K | Word100K |  UniDic |
 |----------------------|--------:|--------:|--------:|---------:|--------:|
@@ -70,7 +70,7 @@ We measured the elapsed time [ms] to perform `find_iter()` provided by the Aho-C
 
 ## Non-Overlapping Leftmost-Longest Match
 
-We measured the elapsed time [ms] to perform `leftmost_find_iter()` (resp. `find_iter()`) with the `MatchKind::LeftmostLongest` specification provided by daachorse (resp. aho-corasick).
+We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind::LeftmostLongest` specification provided by daachorse (resp. aho-corasick).
 
 | Library              | Word100 |  Word5K | Word15K | Word100K |  UniDic |
 |----------------------|--------:|--------:|--------:|---------:|--------:|
@@ -81,7 +81,7 @@ We measured the elapsed time [ms] to perform `leftmost_find_iter()` (resp. `find
 
 ## Non-Overlapping Leftmost-First Match
 
-We measured the elapsed time [ms] to perform `leftmost_find_iter()` (resp. `find_iter()`) with the `MatchKind:: LeftmostFirst` specification provided by daachorse (resp. aho-corasick).
+We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind:: LeftmostFirst` specification provided by daachorse (resp. aho-corasick).
 
 | Library              | Word100 |  Word5K | Word15K | Word100K |  UniDic |
 |----------------------|--------:|--------:|--------:|---------:|--------:|
