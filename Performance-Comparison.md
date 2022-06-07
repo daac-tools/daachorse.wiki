@@ -42,7 +42,7 @@ The following is the specification of the used machine:
 
 # Experimental Result
 
-The benchmark code can be found [here](https://github.com/legalforce-research/daachorse/tree/main/bench).
+The benchmark code can be found [here](https://github.com/daac-tools/daachorse/tree/main/bench).
 
 ## Overlapping Match
 
