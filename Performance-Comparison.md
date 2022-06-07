@@ -13,7 +13,7 @@ We used the following two types of datasets for our experiments:
    - Patterns: 100K English words used in *[fst](https://github.com/BurntSushi/fst)* crate for benchmarking.
    - Text: *[The Adventures of Sherlock Holmes (by Arthur Conan Doyle)](https://www.gutenberg.org/ebooks/1661)* available at Project Gutenberg.
  - **UniDic**
-   - Patterns: 675K Japanese words from [UniDic](https://clrd.ninjal.ac.jp/unidic/).
+   - Patterns: 675K Japanese words from [UniDic](https://clrd.ninjal.ac.jp/unidic/en).
    - Text: *[I Am a Cat (by Soseki Natsume)](https://www.aozora.gr.jp/cards/000148/card789.html)* available at Aozora Bunko.
 
 ## Implementations
