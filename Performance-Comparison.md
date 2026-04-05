@@ -23,7 +23,7 @@ We compared the following Aho-Corasick implementations:
 * [aho-corasick](https://github.com/BurntSushi/aho-corasick) (v1.1.4)
   * NFA (`.kind(None)`)
   * DFA (`.kind(Some(AhoCorasickKind::DFA))`)
-* daachorse (v1.0.0, this library)
+* daachorse (v1.0.1, this library)
   * bytewise
   * charwise
 
