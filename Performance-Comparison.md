@@ -78,12 +78,12 @@ We measured the execution time [ms] of the `leftmost_find_iter()` function (resp
 
 | Library                  | Words100 | Words5K  | Words15K | Words100K | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:|
-| aho-corasick (NFA)       | **0.88** |     5.34 |     5.63 |      6.93 |    11.08 |
-| aho-corasick (DFA)       |     0.90 | **1.79** | **2.45** |      4.33 |    11.43 |
-| daachorse (bytewise u64) |     4.48 |     4.54 |     4.51 |      4.54 | **1.12** |
-| daachorse (bytewise u32) |     4.43 |     5.16 |     4.52 |      4.49 |     1.46 |
-| daachorse (charwise u64) |     4.10 |     4.09 |     3.67 |  **3.46** |     1.44 |
-| daachorse (charwise u32) |     4.18 |     4.29 |     3.73 |  **3.50** |     1.43 |
+| aho-corasick (NFA)       | **0.90** |     5.15 |     5.70 |      7.20 |    19.41 |
+| aho-corasick (DFA)       | **0.90** | **1.81** | **2.53** |      4.95 |    25.35 |
+| daachorse (bytewise u64) |     4.87 |     4.53 |     4.63 |      5.33 |    11.88 |
+| daachorse (bytewise u32) |     4.73 |     4.80 |     4.53 |      5.24 |    11.68 |
+| daachorse (charwise u64) |     4.14 |     4.05 |     3.68 |      3.86 |     6.46 |
+| daachorse (charwise u32) |     4.05 |     3.94 |     3.70 |  **3.84** | **6.37** |
 
 ## Non-Overlapping Leftmost-First Match
 
@@ -91,12 +91,12 @@ We measured the execution time [ms] of the `leftmost_find_iter()` function (resp
 
 | Library                  | Words100 | Words5K  | Words15K | Words100K | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:|
-| aho-corasick (NFA)       |     4.05 |     6.29 |     7.11 |     10.17 |    10.32 |
-| aho-corasick (DFA)       | **0.55** | **1.04** | **1.30** |      2.33 |     3.45 |
-| daachorse (bytewise u64) |     3.15 |     3.25 |     3.18 |      3.34 | **1.53** |
-| daachorse (bytewise u32) |     3.15 |     3.25 |     3.19 |      3.34 | **1.53** |
-| daachorse (charwise u64) |     2.79 |     2.68 |     2.40 |      2.24 |     1.57 |
-| daachorse (charwise u32) |     2.73 |     2.65 |     2.35 |  **2.20** |     1.58 |
+| aho-corasick (NFA)       | **0.91** |     5.35 |     5.94 |      6.74 |     9.21 |
+| aho-corasick (DFA)       |     0.94 | **1.82** | **2.42** |      5.04 |    10.21 |
+| daachorse (bytewise u64) |     4.76 |     4.60 |     4.62 |      4.89 |     3.73 |
+| daachorse (bytewise u32) |     4.45 |     4.53 |     4.52 |      4.91 |     3.85 |
+| daachorse (charwise u64) |     4.06 |     4.02 |     3.66 |  **3.63** | **3.39** |
+| daachorse (charwise u32) |     4.06 |     3.93 |     3.71 |  **3.63** |     3.44 |
 
 ## Memory usage
 
@@ -104,8 +104,8 @@ We measured the memory usage [MiB] reported by `heap_bytes()` provided by the Ah
 
 | Library                  |   Word100 |    Word5K | Word15K | Word100K |  UniDic |
 | ------------------------ | ---------:| ---------:| -------:| --------:| -------:|
-| aho-corasick (NFA)       |     0.071 |     0.667 |     1.5 |     12.8 |    63.5 |
-| aho-corasick (DFA)       |     0.276 |    17.268 |    44.0 |    763.4 |  2664.2 |
+| aho-corasick (NFA)       |     0.228 |     0.507 |     1.1 |      9.7 |    38.5 |
+| aho-corasick (DFA)       |     0.228 |    15.871 |    37.3 |    637.5 |  1775.3 |
 | daachorse (bytewise u64) |     0.013 |     0.445 |     1.1 |      9.0 |    30.7 |
 | daachorse (bytewise u32) |     0.013 |     0.426 |     1.0 |      8.6 |    28.2 |
 | daachorse (charwise u64) |     0.016 |     0.568 |     1.4 |     11.6 |    27.8 |
