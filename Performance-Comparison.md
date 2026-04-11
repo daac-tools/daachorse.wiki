@@ -112,3 +112,9 @@ We measured the memory usage [MiB] reported by `heap_bytes()` provided by the Ah
 | daachorse (charwise u32) |     0.016 |     0.549 |     1.3 |     11.2 |    25.3 |
 | fst                      | **0.001** | **0.109** | **0.1** |  **1.0** | **2.8** |
 | yada                     |     0.005 |     0.346 |     0.3 |      2.9 |     9.4 |
+
+# Summary
+
+These experimental results show that daachorse operates more efficiently than other libraries in situations with a very large number of search patterns.
+This characteristic is particularly effective for applications such as string tokenization using word or feature dictionaries.
+Although experimental results may vary depending on the execution environment, this characteristic is supported by verification from multiple users.
