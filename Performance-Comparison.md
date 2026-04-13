@@ -30,8 +30,9 @@ We compared the following Aho-Corasick implementations:
   * bytewise
   * charwise
 
-In addition, we compared the following pattern matching automaton implementations:
+In addition, we compared the following pattern matching implementations:
 
+* [crawdad](https://github.com/daac-tools/crawdad)(v0.4.0)
 * [fst](https://github.com/BurntSushi/fst) (v0.4.7)
 * [yada](https://github.com/takuyaa/yada) (v0.5.1)
 
