@@ -46,7 +46,7 @@ The following is the specification of the used machine:
 
 # Experimental Result
 
-The benchmark code can be found [here](https://github.com/legalforce-research/stringmatch-bench).
+The benchmark code can be found [here](https://github.com/daac-tools/stringmatch-bench).
 
 ## Overlapping Match
 
