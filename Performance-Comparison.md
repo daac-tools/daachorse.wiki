@@ -55,7 +55,7 @@ The benchmark code can be found [here](https://github.com/daac-tools/stringmatch
 
 We measured the execution time [ms] of the `find_overlapping()` function provided by each Aho-Corasick implementation. For fst and yada, we performed common prefix searches from all positions in the target text.
 
-| Library                  | Words100 | Words5K  | Words15K | Words100K | cl100k_base | o200k_base | UniDic   |
+| Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
 | daachorse/bytewise | **1.12** | 2.08 | 2.08 | 8.00 | **11.63** | **12.46** | 22.49 |
 | daachorse/charwise | 1.25 | **2.01** | **1.83** | **5.28** | N/A | N/A | 12.44 |
@@ -65,13 +65,13 @@ We measured the execution time [ms] of the `find_overlapping()` function provide
 | crawdad/trie | 8.10 | 10.10 | 10.20 | 10.35 | N/A | N/A | **12.22** |
 | fst/map | 42.71 | 57.32 | 63.54 | 82.09 | 113.31 | 132.90 | 138.63 |
 
-* Since cl100k_base and o200k_base contain non-Unicode, some libraries do not support them. Additionally, while yada supports byte sequence patterns, it has been omitted due to an error.
+* Since cl100k_base and o200k_base contain non-Unicode, some libraries do not support them.
 
 ## Non-Overlapping Shortest Match
 
 We measured the execution time [ms] of the `find_iter()` function provided by each Aho-Corasick implementation.
 
-| Library                  | Words100 | Words5K  | Words15K | Words100K | cl100k_base | o200k_base | UniDic   |
+| Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
 | daachorse/bytewise | **1.07** | **2.04** | 2.00 | 6.92 | **2.06** | **2.07** | 2.39 |
 | daachorse/charwise | 1.36 | 2.08 | **1.96** | **5.08** | N/A | N/A | **2.00** |
@@ -82,7 +82,7 @@ We measured the execution time [ms] of the `find_iter()` function provided by ea
 
 We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind::LeftmostLongest` specification provided by daachorse (resp. aho-corasick).
 
-| Library                  | Words100 | Words5K  | Words15K | Words100K | cl100k_base | o200k_base | UniDic   |
+| Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
 | daachorse/bytewise | **0.72** | **1.44** | **1.42** | 8.40 | **9.36** | **9.72** | 16.04 |
 | daachorse/charwise | 0.79 | 1.52 | 1.46 | **5.73** | N/A | N/A | **10.67** |
@@ -93,7 +93,7 @@ We measured the execution time [ms] of the `leftmost_find_iter()` function (resp
 
 We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind:: LeftmostFirst` specification provided by daachorse (resp. aho-corasick).
 
-| Library                  | Words100 | Words5K  | Words15K | Words100K | cl100k_base | o200k_base | UniDic   |
+| Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
 | daachorse/bytewise | **0.69** | **1.41** | **1.37** | 7.44 | **8.02** | **8.03** | 5.31 |
 | daachorse/charwise | 0.81 | 1.56 | 1.48 | **5.66** | N/A | N/A | **4.17** |
@@ -104,7 +104,7 @@ We measured the execution time [ms] of the `leftmost_find_iter()` function (resp
 
 We measured the memory usage [MiB] reported by `heap_bytes()` provided by the Aho-Corasick implementations. For fst and yada, we measured the data buffer size obtained by their constructors.
 
-| Library                  | Words100 | Words5K  | Words15K | Words100K | cl100k_base | o200k_base | UniDic   |
+| Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
 | aho-corasick (NFA)       |     0.228 |     0.507 |     1.1 |      9.7 | 11.7 | 18.9 | 38.5 |
 | aho-corasick (DFA)       |     0.228 |    15.871 |    37.3 |    637.5 | 220.2 | 427.7 | 1775.3 |
