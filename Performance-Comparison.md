@@ -91,7 +91,7 @@ We measured the execution time [ms] of the `leftmost_find_iter()` function (resp
 
 ## Non-Overlapping Leftmost-First Match
 
-We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind:: LeftmostFirst` specification provided by daachorse (resp. aho-corasick).
+We measured the execution time [ms] of the `leftmost_find_iter()` function (resp. `find_iter()`) with the `MatchKind::LeftmostFirst` specification provided by daachorse (resp. aho-corasick).
 
 | Library                  | Word100 | Word5K  | Word15K | Word100K | cl100k_base | o200k_base | UniDic   |
 | ------------------------ | --------:| --------:| --------:| ---------:| --------:| --------:| --------:|
